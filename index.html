@@ -1,0 +1,456 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Minerais de Ferro | Beleza Natural em Cada Detalhe</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#747878",
+                        "tertiary": "#000000",
+                        "background": "#f9f9f9",
+                        "secondary-container": "#e3e2e2",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-background": "#1a1c1c",
+                        "on-tertiary-container": "#838484",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#5f5e5e",
+                        "tertiary-fixed": "#e2e2e2",
+                        "surface-variant": "#e2e2e2",
+                        "primary": "#000000",
+                        "primary-container": "#1c1b1b",
+                        "secondary-fixed-dim": "#c7c6c6",
+                        "on-error": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#5e5e5e",
+                        "secondary-fixed": "#e3e2e2",
+                        "surface-dim": "#dadada",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "inverse-on-surface": "#f0f1f1",
+                        "inverse-primary": "#c8c6c5",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface": "#f9f9f9",
+                        "surface-bright": "#f9f9f9",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#2f3131",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#858383",
+                        "primary-fixed": "#e5e2e1",
+                        "outline-variant": "#c4c7c7",
+                        "on-surface-variant": "#444748",
+                        "tertiary-container": "#1a1c1c",
+                        "surface-container-low": "#f3f3f4",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-secondary-fixed-variant": "#464747",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "surface-container-high": "#e8e8e8",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#474746",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-secondary-container": "#646464",
+                        "surface-container": "#eeeeee"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "1.5rem",
+                        "container-max": "1440px",
+                        "margin-mobile": "1rem",
+                        "stack-sm": "0.5rem",
+                        "stack-lg": "3rem",
+                        "gutter": "1.5rem",
+                        "margin-desktop": "4rem"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "body-lg": ["Work Sans"],
+                        "body-sm": ["Work Sans"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "display-xl": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(249, 249, 249, 0) 0%, rgba(249, 249, 249, 1) 100%);
+        }
+        
+        .card-hover:hover .card-image { transform: scale(1.05); }
+        .card-image { transition: transform 0.5s ease-in-out; }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="bg-surface/80 backdrop-blur-md dark:bg-inverse-surface/80 docked full-width top-0 sticky z-50 border-b border-outline-variant/30 flat no shadows">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-8">
+<a class="font-display-xl text-[24px] md:text-headline-md tracking-tighter text-primary dark:text-on-primary uppercase font-extrabold" href="#">
+                    Minerais de Ferro
+                </a>
+<div class="hidden md:flex gap-6">
+<a href="index.html" class="text-on-background/70 hover:text-on-background transition-colors font-body-lg">Home</a>
+<a href="produto.html" class="text-on-background/70 hover:text-on-background transition-colors font-body-lg">Shop</a>
+<a href="sobre.html" class="text-on-background/70 hover:text-on-background transition-colors font-body-lg">About</a>
+<a href="contato.html" class="text-on-background/70 hover:text-on-background transition-colors font-body-lg">Contact</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center bg-surface-container-low px-4 py-2 rounded-full border border-outline-variant/20">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-sm px-2 w-48" placeholder="Pesquisar..." type="text"/>
+</div>
+<button class="material-symbols-outlined text-primary scale-95 active:scale-90 transition-transform">shopping_bag</button>
+<button class="material-symbols-outlined text-primary scale-95 active:scale-90 transition-transform">account_circle</button>
+<button class="md:hidden material-symbols-outlined text-primary">menu</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[870px] w-full overflow-hidden flex items-center">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A massive, high-resolution macro photograph of a raw amethyst crystal with deep violet hues and sharp geometric facets. The lighting is dramatic and directional, creating high contrast between the luminous interior and the rough, earthy exterior. The aesthetic is clean and museum-quality, set against a subtle, slightly textured grey backdrop to maintain a minimalist gallery feel. Soft atmospheric light filters from the side, emphasizing the mineral's natural complexity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm0zK6flDG-Ro5IG7ZyeuzOqP1bg74KkQtH3ecw6JlBritbKJ3QqnfoKROkPCQz5Lh7aD91g1QriDJQXBjnHMITVKjwbzEL8_zgTILUrYzUiWKMBU7hvtZ3-ImaplBQejpeKZJmOjvD3MDUnxhUdaG9HzLW4pcpCrVXtvudly20J8_FGBjx6fIZUUKvSvvUK9Sb7vwKfMl15WRTymty_2ESXDeEtweJEjxzpP_O1YaTurQ2FeVe5ErHvveLwkTeODnhm48aV2pmWg"/>
+<div class="absolute inset-0 hero-gradient"></div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl">
+<p class="font-label-caps text-label-caps text-primary mb-4 tracking-[0.2em] uppercase">Exclusividade Geológica</p>
+<h1 class="font-display-xl text-[48px] md:text-display-xl text-primary mb-8 leading-tight">
+                        Beleza Natural <br/>em Cada Detalhe
+                    </h1>
+<button class="bg-primary text-on-primary px-10 py-4 font-label-caps text-label-caps uppercase tracking-widest hover:bg-secondary transition-all transform hover:-translate-y-1 active:scale-95">
+                        Ver Novidades
+                    </button>
+</div>
+</div>
+</section>
+<!-- Categories Section -->
+<section class="py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col items-center mb-16">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary text-center uppercase tracking-widest mb-4">Categorias</h2>
+<div class="w-12 h-1 bg-primary"></div>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar gap-gutter md:justify-center pb-4">
+<div class="flex-shrink-0 flex flex-col items-center gap-4 group cursor-pointer">
+<div class="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border border-outline-variant/30 p-1 group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-110 transition-transform duration-500" data-alt="A collection of raw, unpolished mineral specimens including quartz and pyrite, displayed on a clean white surface. The lighting is soft and even, highlighting the diverse textures and organic shapes of the stones. The composition is minimalist and elegant, focused on the raw state of geological wonders." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArQnfDEnlZEpWqrgyFxX96_rPQwqrNyvR63sjEZBLm2yGCthdj99N2KYzkV-NE6SuxzvhHk7OVfM44WE-QRRokF6hV_9HjlKtNtUJFM0bZC0eFpw3xzR26tFrogOFqpvfRglugrLbMeIB_G83Wb-YA_vbjVbdZexlk63APtj8qURAgMAple_8IrnKVOB-9EGcSvPkiwugO8rIhu3qA8GvWRqS7Gjc9MVkzsGJim7z8y2BRXtx8vij3f73a3YwPfVj6_B96l59imj4"/>
+</div>
+<span class="font-label-caps text-label-caps uppercase tracking-tighter">Brutos</span>
+</div>
+<!-- Repeats for other categories -->
+<div class="flex-shrink-0 flex flex-col items-center gap-4 group cursor-pointer">
+<div class="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border border-outline-variant/30 p-1 group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-110 transition-transform duration-500" data-alt="A perfectly faceted, translucent green emerald gemstone reflecting soft studio light. The cut is expert, showing symmetrical light patterns within the stone. It sits on a minimal light grey pedestal, emphasizing its clarity and luxurious appeal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHkWoDlV7SGIzr0VnUh5nB6AjvOcG7Ynflf5Zh41Xgkd4xYu7A8nHKL7MFbYIXr2cPtvODGRMZNAjt6_9XWrdo0y48vDMYPayRlVA7j0Am4lSaKLImkS4AGmHBdo7jveUZChA2LXiBq-8p1SzRbSdwkjt3cUmABupwgOr-0eovbyyGfGbCIyDJotowJ0kz8HVGl4L5pI-_MZORux8Qpp_rC6zp2NLmGgimla2nFC1Xmzj_PTIeC4EkFjtzvVel5yQJuqonu59HqNc"/>
+</div>
+<span class="font-label-caps text-label-caps uppercase tracking-tighter">Lapidados</span>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-4 group cursor-pointer">
+<div class="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border border-outline-variant/30 p-1 group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-110 transition-transform duration-500" data-alt="A delicate gold necklace featuring a minimalist raw mineral pendant. The piece is photographed in a high-fashion style, with soft shadows and a pristine white background. The focus is on the craftsmanship and the natural beauty of the gemstone integration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWq0VLFGqWQW2bZfrQAp7oxxMOlcY6ob6QX1CBCS9Nq1ua_POV2Lki6D7PkEbNPvu0IKOTps64qHXVuVTkdRkJfTQqrE4czBVtppS7OExEeAu9-bTwdMgFynDvmvPejd6tlK15S2o2FjrYpVEjpjrDRdjU5D5TxZrVPCHXcKbOpPWmsHHOoEI8e1syedkOUkCIYwbUqhR4G5CA3xDYrqHytLRGY0-_zMtL4BqetchTSCXslapyy0isc-TPSNSfcqsUA7OfeWKT6V8"/>
+</div>
+<span class="font-label-caps text-label-caps uppercase tracking-tighter">Joias</span>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-4 group cursor-pointer">
+<div class="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border border-outline-variant/30 p-1 group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-110 transition-transform duration-500" data-alt="A handcrafted decorative object made from carved mineral stone, showing beautiful natural veins and patterns. The object is set in a modern, sunlit interior with clean lines and a peaceful atmosphere. The aesthetic is organic yet sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD73LjXjA6qnNepO7mOmeo1q7Q4HaVrPZkzMdSTeRfGiobR8WbyJmj_cYfUigsK8j7sQwR6s-Th6fV0os3p1MlyU3kqzCvkExGMzXzFNSw_CsCzgEsmIifJhdY3U0Qwab4Koo0JMFE0hLzPJ1j9nR0cxfX1uuLlcUgwiePP2P_5t2IRKtfbP4WpJk8KNztpLEr5tsWgJNcL-w3Te2PpmdFOqCYJJEkDoXXwq4Zr__wUJUacSNPJd3rsW-gReqo7DPRlD9ucg4M_yG8"/>
+</div>
+<span class="font-label-caps text-label-caps uppercase tracking-tighter">Artesanato</span>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-4 group cursor-pointer">
+<div class="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border border-outline-variant/30 p-1 group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-110 transition-transform duration-500" data-alt="A curated display of rare mineral specimens arranged in a geometric, museum-style layout. Each piece is unique, showcasing a variety of colors from deep blues to bright oranges. The lighting is focused and professional, treating each stone as a work of art." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCw9WZmOzShKTobt6N1-y1i8UiekIr1FE51rNmqoii4mNkyCWBqVqmQWCymiEDsEOwpjPimfTL3H6gvUr-qzf764H3d52cQgKkfYDGiAzwiT-mt1o8Mi9xQR5H8f3a62CpVCh92b50Y4ElUKiHRARSQw8anLyhVFTM0WFQYldwm0IgwUPo4Cheo8HLr04sM96UKKqwGbZBpd4Oy7IPqlus5j5v9YV50GrmFlHZxVl_a0LMQnPlibyl4NcZGaesWA1NftKeaW6jxfN8"/>
+</div>
+<span class="font-label-caps text-label-caps uppercase tracking-tighter">Coleções</span>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-4 group cursor-pointer">
+<div class="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border border-outline-variant/30 p-1 group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-110 transition-transform duration-500" data-alt="A handful of smooth, polished river stones and tumbled minerals in various earthy tones. They are displayed in a clean glass bowl, with natural light reflecting off their glossy surfaces. The mood is calm, tactile, and grounded in nature." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiSUlA8RHN6HZtQRTc7NU9VrAXLq4TAD5zy4mKUdu092yie-w9L3vSL5M3AkbGP5GkMhKURFtpxAD-7BylXgXNoqM40x9fHMMYDZ1wfQAAq20R6nGFM7hWJf8pIFvyR0ngHEnyJDlts-2GA5V6ZAJ067zbuUek_HhIiM2J4bBUWTQ3zlcvvOUx9sGkJYBF1DNChYaWM-xwVzygNUB0hDVtSDe5d3K1ObfdgCPZo3j-wZ954_VkH7RLsJPCgBuAWipahG7jmFRLk-I"/>
+</div>
+<span class="font-label-caps text-label-caps uppercase tracking-tighter">Pedras Roladas</span>
+</div>
+</div>
+</section>
+<!-- Featured Products (Os Queridinhos) -->
+<section class="py-stack-lg bg-surface-container-low">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary uppercase tracking-widest">Os Queridinhos</h2>
+<p class="font-body-sm text-secondary mt-2">Nossas peças mais desejadas e únicas.</p>
+</div>
+<div class="hidden md:flex gap-4">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar gap-gutter pb-8 -mx-margin-mobile px-margin-mobile md:mx-0 md:px-0">
+<!-- Product Card 1 -->
+<div class="flex-shrink-0 w-72 bg-surface rounded-none overflow-hidden card-hover border border-outline-variant/10 shadow-sm transition-all hover:shadow-xl">
+<div class="h-80 w-full overflow-hidden bg-white">
+<img class="w-full h-full object-cover card-image" data-alt="A close-up shot of a stunning lab-grown blue crystal cluster with intricate, angular structures. The lighting is crisp and bright, reflecting off the crystal's facets to create a sparkling, ethereal effect. The background is a clean, neutral white, following the minimalist gallery aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5OMye5OWyxT56FoZnJbDNd1MSOsq62b3xfjxI9NbqW89BOXn29S8po0J0CHmowQQ450l_KvQh1vRFjx3pMLqntDm9hMPctg3NVW1e_gE2ktB7kjrH5bDFVFmnPhBolMLJw7RIraxVMRbkpasUsxZxsyb2_pRvDNoubtNHc8VxcNp4Y9M_U4NqLTLaOd9KojvQIW1pMYJ46zGNkOShNk0lRc6IIm5zlzSmWy-yjukeAmrFOogKGIE1PCC8lvart9wpGK2Cs7mndTg"/>
+</div>
+<div class="p-6">
+<span class="font-label-caps text-[10px] text-secondary-fixed-dim uppercase tracking-widest">Brutos • Especial</span>
+<h3 class="font-headline-md text-headline-md text-primary mt-2 mb-4">Labradorite Blue</h3>
+<div class="flex justify-between items-center mb-6">
+<span class="font-headline-md text-primary">R$ 489,00</span>
+</div>
+<button class="w-full bg-[#25D366] text-white py-3 rounded-none flex items-center justify-center gap-2 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+                                Comprar via WhatsApp
+                            </button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="flex-shrink-0 w-72 bg-surface rounded-none overflow-hidden card-hover border border-outline-variant/10 shadow-sm transition-all hover:shadow-xl">
+<div class="h-80 w-full overflow-hidden bg-white">
+<img class="w-full h-full object-cover card-image" data-alt="A rare specimen of iron pyrite, also known as fool's gold, featuring perfect cubic crystal formations that catch the light with a warm metallic luster. The stone is positioned on a minimal charcoal-grey surface, creating a sophisticated contrast that highlights its geometric perfection." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDr6mShxkJqMzySDGmiTLzF6CBVmx5MQgS9Y-YYEw8MHposAzWx4q3canvmm2k63F1exLPOEFasS4J_oPvOMbELc8_hU3mUBPxgfFB-2nmmXebikBpqLVWOwlWfRIQHppfrfYdyDa-nLAOQOHZ1sOM-qnfUyk6lMhEpFEeP0f0tGTicoG5tClMB9ITodbR1LLE8KkZ8nbSKQY_rzpoYQd-hhTpOkVcnvQMwaIZn7UoCZIbzzy62tq4ZuUTdb6uGzfZjt87tzQnme1s"/>
+</div>
+<div class="p-6">
+<span class="font-label-caps text-[10px] text-secondary-fixed-dim uppercase tracking-widest">Coleções • Raro</span>
+<h3 class="font-headline-md text-headline-md text-primary mt-2 mb-4">Pirita Cubo Perfeito</h3>
+<div class="flex justify-between items-center mb-6">
+<span class="font-headline-md text-primary">R$ 1.250,00</span>
+</div>
+<button class="w-full bg-[#25D366] text-white py-3 rounded-none flex items-center justify-center gap-2 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+                                Comprar via WhatsApp
+                            </button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="flex-shrink-0 w-72 bg-surface rounded-none overflow-hidden card-hover border border-outline-variant/10 shadow-sm transition-all hover:shadow-xl">
+<div class="h-80 w-full overflow-hidden bg-white">
+<img class="w-full h-full object-cover card-image" data-alt="A high-quality clear quartz point, perfectly transparent and radiating a pure, brilliant light. The crystal is shot in a bright, airy setting with soft natural light creating delicate reflections and shadows. The image captures the essence of geological purity and minimalist design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIsOYVslzk14kRAtoWUvn0H1uilD5kUkHqqLD9ww1OptXy2x-EhC17sNhPZyCtK_gJMB0zN3Y1FBWKyA1_zt76amHMvIoibywRdNhzOebAakhoD4IoMrp5OE1F_YR-iGR4q4WcIbBT8hhWPzbWd_x2Cd4oAtz8MlXzKdtmKctyPFvZOq5-goWhfTOs13jZLz5MbAEzGlK1LAQ7ONneQ-B5_phkYCbM17LMDzmjnKET8O6w_Lt3K7geSkMPCdCjDmraaav6TJu8lMA"/>
+</div>
+<div class="p-6">
+<span class="font-label-caps text-[10px] text-secondary-fixed-dim uppercase tracking-widest">Brutos • Essencial</span>
+<h3 class="font-headline-md text-headline-md text-primary mt-2 mb-4">Quartzo Hialino</h3>
+<div class="flex justify-between items-center mb-6">
+<span class="font-headline-md text-primary">R$ 180,00</span>
+</div>
+<button class="w-full bg-[#25D366] text-white py-3 rounded-none flex items-center justify-center gap-2 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+                                Comprar via WhatsApp
+                            </button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="flex-shrink-0 w-72 bg-surface rounded-none overflow-hidden card-hover border border-outline-variant/10 shadow-sm transition-all hover:shadow-xl">
+<div class="h-80 w-full overflow-hidden bg-white">
+<img class="w-full h-full object-cover card-image" data-alt="A collection of tumbled obsidian stones, smooth and reflective with a deep black, glass-like finish. They are arranged on a minimalist white porcelain tray, emphasizing their polished texture and solid color. The lighting is controlled to minimize harsh reflections and maintain an elegant, understated look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxU9yejK1SQG8jjkS2su8mWzuoPGji7p_JT7xD0xpU91x4SJu5AB9AXEGuSxRhhK7GF5s7LhAVrYiVamEUokoxEHM9F3dbs2JKYSiepv0czxW8M0tl-KDyysXQW8dIyREOz7-b73oiP0tSTCBcIX-FOecEY57GmGl52-2XX-TFFmBMwhVmbUG4zhRRl3OG0ivGOfolBIM2gzwT0GR40SqV2Ao1C_6Z39p2EtwU2jr3CCpgngr01ahZE6C7rhIpvhUx5CbKfLLbrSM"/>
+</div>
+<div class="p-6">
+<span class="font-label-caps text-[10px] text-secondary-fixed-dim uppercase tracking-widest">Roladas • Proteção</span>
+<h3 class="font-headline-md text-headline-md text-primary mt-2 mb-4">Obsidiana Negra</h3>
+<div class="flex justify-between items-center mb-6">
+<span class="font-headline-md text-primary">R$ 95,00</span>
+</div>
+<button class="w-full bg-[#25D366] text-white py-3 rounded-none flex items-center justify-center gap-2 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+                                Comprar via WhatsApp
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- New Arrivals (Novidades) -->
+<section class="py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-12">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary uppercase tracking-widest">Novidades</h2>
+<div class="w-16 h-1 bg-primary mt-2"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Product Card Grid Item -->
+<div class="group bg-surface rounded-none overflow-hidden card-hover border border-outline-variant/10 transition-all">
+<div class="aspect-[3/4] overflow-hidden bg-white relative">
+<img class="w-full h-full object-cover card-image" data-alt="A cluster of rare pink calcite crystals with soft, pastel rose tones and a velvety surface texture. The shot is high-key and bright, evoking a sense of calm and natural luxury. The composition is off-center, creating a dynamic and modern visual for the new arrivals collection." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_DIb8vBgVZG4USRopvBLkXvfEbUtHJl6aPHg6eBYSTu6_mYCRvn1Ch-VOQILBeHQTkU4xcIq4d7nTfUVoSmox2GO5cXe1WdV6QZjpzbWzDBGq9Emxd5C3tl4caRHh2ecAzboWcahHRHXcYoUrHT4qXPb1CTy_ndpVc0YvcUauoosESEXNqfKofEfWvW10EaPxzn0gNSrjyXz313nAbgNYERgT7eckx0uGbodDB18V7aBx6MkqAkagGhCvgY07g_n4NgIhisblWtc"/>
+<div class="absolute top-4 right-4 bg-primary text-on-primary font-label-caps text-[10px] px-3 py-1 uppercase tracking-widest">New</div>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">Calcita Rosa</h3>
+<p class="font-body-sm text-secondary mb-4">R$ 320,00</p>
+<button class="w-full bg-primary text-on-primary py-3 font-label-caps text-[10px] uppercase tracking-widest hover:bg-secondary transition-all">Explorar</button>
+</div>
+</div>
+<!-- Repeats for 3 more items -->
+<div class="group bg-surface rounded-none overflow-hidden card-hover border border-outline-variant/10 transition-all">
+<div class="aspect-[3/4] overflow-hidden bg-white relative">
+<img class="w-full h-full object-cover card-image" data-alt="An ethereal specimen of desert rose selenite, featuring delicate, petal-like crystal structures in a warm sandy beige. The lighting is soft and golden, highlighting the organic, floral-like appearance of the mineral. The aesthetic is clean and high-end, focusing on the unique geological form." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9OO9e1565OFGj_lro_xooif6TscqGvM5GsjncjrOL3MIDYFM8sMnGprqM-kiB_8_iXkZsjKKEOlTq-HQUOUb3sn8QtwAqDhgR7QEWAsMDoWEfj_XiW_Qrbh4Npe7V24WGpgl7ut26VieuDu6GOdbLTfuTXkI3HrtRsdS0YOGdVdy4fWZrlHINWzDJX4smSggHdsCy5tZUN7qoy04QT5z3cteFB6Fwqzfa0sHFt7jmsLDXXgKkEemleegnfSam-79U1z-YnrrfPsA"/>
+<div class="absolute top-4 right-4 bg-primary text-on-primary font-label-caps text-[10px] px-3 py-1 uppercase tracking-widest">New</div>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">Rosa do Deserto</h3>
+<p class="font-body-sm text-secondary mb-4">R$ 145,00</p>
+<button class="w-full bg-primary text-on-primary py-3 font-label-caps text-[10px] uppercase tracking-widest hover:bg-secondary transition-all">Explorar</button>
+</div>
+</div>
+<div class="group bg-surface rounded-none overflow-hidden card-hover border border-outline-variant/10 transition-all">
+<div class="aspect-[3/4] overflow-hidden bg-white relative">
+<img class="w-full h-full object-cover card-image" data-alt="A deep green malachite stone with distinctive, flowing concentric patterns on its polished surface. The colors are rich and vibrant, set against a stark white background for maximum impact. The photography is sharp and detailed, capturing every line of the mineral's unique growth pattern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjkRCI3nCAnlHR-Z1uKoyXyLp06w6H0I0Gwk6jsSzZX1IMcumMpbawUSpmYCeP4ZrhmrRUn-D1LhkBzZ2hxr8c-LuurIDj1uZI1a7IJXpggMWGMxhrmSmjoBWV0c1Z7zgweYPP2rwpiD-0v4Pc-GkhY0-kwcUZKcnlRp7uzbPQXGE3NHoBaZFJ-wL7Ks7WBW6eC8wyiBxukDH6WWqoTT-dxeJnYA1XiLDRv5Znnv8xD0q1wUORL0nL3qSxvtnfGQD06aDgFhZ1u0E"/>
+<div class="absolute top-4 right-4 bg-primary text-on-primary font-label-caps text-[10px] px-3 py-1 uppercase tracking-widest">New</div>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">Malaquita Verde</h3>
+<p class="font-body-sm text-secondary mb-4">R$ 560,00</p>
+<button class="w-full bg-primary text-on-primary py-3 font-label-caps text-[10px] uppercase tracking-widest hover:bg-secondary transition-all">Explorar</button>
+</div>
+</div>
+<div class="group bg-surface rounded-none overflow-hidden card-hover border border-outline-variant/10 transition-all">
+<div class="aspect-[3/4] overflow-hidden bg-white relative">
+<img class="w-full h-full object-cover card-image" data-alt="A magnificent citrine crystal cluster with warm, golden honey-colored points. The lighting is warm and inviting, emphasizing the stone's translucence and vibrant energy. The presentation is minimalist and gallery-style, appealing to high-end collectors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv866PrfsbNVpxkWhdvms046mRFFdCYd_NknvyhObsAP5z7symsFc7iTh9-HNokSPKpwmbNqpuI74VfRe_qF2OUQVrIwf8pWAwS_0UanJuSUI81FQCCtTeI_EAx4fdOAlABkxJ7p9SAo1neb5N2y0E7dG3QBULAimVmhWb4cKMVEEONrlvfO960NBhXRCNR1DLUFFi99Dy0dqj7u63o_Coe2_AhDB5QnT-ac_MRAubfSEpk8MeOLDiiQfarRLvEZDn6SvM3YDtf3I"/>
+<div class="absolute top-4 right-4 bg-primary text-on-primary font-label-caps text-[10px] px-3 py-1 uppercase tracking-widest">New</div>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">Citrino Natural</h3>
+<p class="font-body-sm text-secondary mb-4">R$ 890,00</p>
+<button class="w-full bg-primary text-on-primary py-3 font-label-caps text-[10px] uppercase tracking-widest hover:bg-secondary transition-all">Explorar</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-stack-lg bg-tertiary text-on-tertiary overflow-hidden relative">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto relative z-10">
+<div class="flex flex-col items-center mb-16">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-white text-center uppercase tracking-widest mb-4">A Voz dos Colecionadores</h2>
+<div class="w-12 h-1 bg-white"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="text-center md:text-left flex flex-col items-center md:items-start">
+<span class="material-symbols-outlined text-[40px] text-on-tertiary-container mb-6">format_quote</span>
+<p class="font-body-lg text-body-lg text-on-tertiary-container italic mb-6">"As peças da Minerais de Ferro são verdadeiras obras de arte da natureza. O atendimento via WhatsApp foi impecável e a entrega foi muito cuidadosa."</p>
+<div class="font-label-caps text-label-caps text-white uppercase tracking-widest">— Beatriz S., Arquiteta</div>
+</div>
+<div class="text-center md:text-left flex flex-col items-center md:items-start">
+<span class="material-symbols-outlined text-[40px] text-on-tertiary-container mb-6">format_quote</span>
+<p class="font-body-lg text-body-lg text-on-tertiary-container italic mb-6">"Incrível a curadoria. Encontrei uma Pirita perfeita para o meu escritório que se tornou o centro das atenções. Recomendo para colecionadores exigentes."</p>
+<div class="font-label-caps text-label-caps text-white uppercase tracking-widest">— Ricardo M., Geólogo</div>
+</div>
+<div class="text-center md:text-left flex flex-col items-center md:items-start">
+<span class="material-symbols-outlined text-[40px] text-on-tertiary-container mb-6">format_quote</span>
+<p class="font-body-lg text-body-lg text-on-tertiary-container italic mb-6">"Encantada com a qualidade das joias. O acabamento minimalista valoriza demais a pedra bruta. Uma experiência de compra premium."</p>
+<div class="font-label-caps text-label-caps text-white uppercase tracking-widest">— Helena V., Designer</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Commercial Info Grid -->
+<section class="py-stack-lg bg-surface px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter text-center border-y border-outline-variant/30 py-12">
+<div class="flex flex-col items-center p-6 border-b md:border-b-0 md:border-r border-outline-variant/30">
+<span class="material-symbols-outlined text-[32px] text-primary mb-4">payments</span>
+<h4 class="font-headline-md text-headline-md mb-2">Pagamento Seguro</h4>
+<p class="font-body-sm text-secondary">Parcele em até 10x no cartão ou ganhe 10% de desconto no PIX.</p>
+</div>
+<div class="flex flex-col items-center p-6 border-b md:border-b-0 md:border-r border-outline-variant/30">
+<span class="material-symbols-outlined text-[32px] text-primary mb-4">verified</span>
+<h4 class="font-headline-md text-headline-md mb-2">Garantia de Autenticidade</h4>
+<p class="font-body-sm text-secondary">Todos os nossos minerais acompanham certificado de procedência.</p>
+</div>
+<div class="flex flex-col items-center p-6">
+<span class="material-symbols-outlined text-[32px] text-primary mb-4">local_shipping</span>
+<h4 class="font-headline-md text-headline-md mb-2">Entrega Premium</h4>
+<p class="font-body-sm text-secondary">Frete grátis em compras acima de R$ 500 com embalagem reforçada.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-tertiary-container w-full mt-stack-lg border-t border-outline-variant flat">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-stack-lg max-w-container-max mx-auto">
+<div class="flex flex-col gap-6">
+<span class="font-label-caps text-label-caps text-primary dark:text-on-primary uppercase tracking-widest font-extrabold">Minerais de Ferro</span>
+<p class="font-body-sm text-secondary leading-relaxed">Curadoria exclusiva de minerais, gemas e joias. Levando a energia e beleza da terra para o seu espaço.</p>
+<div class="flex gap-4">
+<a class="text-secondary hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-secondary hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-secondary hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-primary dark:text-on-primary uppercase font-bold">Institucional</span>
+<a class="font-body-sm text-secondary hover:text-primary transition-colors" href="#">Nossa História</a>
+<a class="font-body-sm text-secondary hover:text-primary transition-colors" href="#">Como Cuidar</a>
+<a class="font-body-sm text-secondary hover:text-primary transition-colors" href="#">Curadoria</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-primary dark:text-on-primary uppercase font-bold">Atendimento</span>
+<a class="font-body-sm text-secondary hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-sm text-secondary hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-body-sm text-secondary hover:text-primary transition-colors" href="#">Shipping Info</a>
+<a class="font-body-sm text-secondary hover:text-primary transition-colors" href="#">WhatsApp Support</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-primary dark:text-on-primary uppercase font-bold">Newsletter</span>
+<p class="font-body-sm text-secondary">Receba novidades e ofertas exclusivas.</p>
+<div class="flex border-b border-outline-variant py-2">
+<input class="bg-transparent border-none focus:ring-0 text-body-sm w-full p-0" placeholder="Seu e-mail" type="email"/>
+<button class="material-symbols-outlined text-primary">arrow_forward</button>
+</div>
+</div>
+</div>
+<div class="px-margin-mobile md:px-margin-desktop py-8 border-t border-outline-variant/30 text-center">
+<p class="font-body-sm text-body-sm text-secondary">© 2024 Minerais de Ferro Gallery. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Micro-interactions and smooth reveal
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Sticky Navbar effect on scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body></html>

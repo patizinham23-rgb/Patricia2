@@ -1,0 +1,13 @@
+{
+  "name": "minerais-de-ferro",
+  "version": "1.0.0",
+  "description": "Minerais de Ferro Gallery — E-commerce de gemas e minerais",
+  "scripts": {
+    "start": "npx serve . -p 3000",
+    "dev": "npx live-server --port=3000 --open=index.html",
+    "preview": "npx serve . -p 8080"
+  },
+  "keywords": ["minerais", "gemas", "ecommerce", "stitch"],
+  "author": "Minerais de Ferro Gallery",
+  "license": "MIT"
+}

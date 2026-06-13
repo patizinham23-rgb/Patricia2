@@ -1,0 +1,324 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contato | Minerais de Ferro</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "outline": "#747878",
+                      "tertiary": "#000000",
+                      "background": "#f9f9f9",
+                      "secondary-container": "#e3e2e2",
+                      "on-secondary": "#ffffff",
+                      "surface-container-highest": "#e2e2e2",
+                      "on-background": "#1a1c1c",
+                      "on-tertiary-container": "#838484",
+                      "error": "#ba1a1a",
+                      "surface-tint": "#5f5e5e",
+                      "tertiary-fixed": "#e2e2e2",
+                      "surface-variant": "#e2e2e2",
+                      "primary": "#000000",
+                      "primary-container": "#1c1b1b",
+                      "secondary-fixed-dim": "#c7c6c6",
+                      "on-error": "#ffffff",
+                      "on-surface": "#1a1c1c",
+                      "on-primary": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary": "#5e5e5e",
+                      "secondary-fixed": "#e3e2e2",
+                      "surface-dim": "#dadada",
+                      "tertiary-fixed-dim": "#c6c6c7",
+                      "inverse-on-surface": "#f0f1f1",
+                      "inverse-primary": "#c8c6c5",
+                      "primary-fixed-dim": "#c8c6c5",
+                      "on-tertiary-fixed-variant": "#454747",
+                      "surface": "#f9f9f9",
+                      "surface-bright": "#f9f9f9",
+                      "error-container": "#ffdad6",
+                      "inverse-surface": "#2f3131",
+                      "on-error-container": "#93000a",
+                      "on-primary-container": "#858383",
+                      "primary-fixed": "#e5e2e1",
+                      "outline-variant": "#c4c7c7",
+                      "on-surface-variant": "#444748",
+                      "tertiary-container": "#1a1c1c",
+                      "surface-container-low": "#f3f3f4",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "on-secondary-fixed-variant": "#464747",
+                      "on-secondary-fixed": "#1b1c1c",
+                      "surface-container-high": "#e8e8e8",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-fixed-variant": "#474746",
+                      "on-primary-fixed": "#1c1b1b",
+                      "on-secondary-container": "#646464",
+                      "surface-container": "#eeeeee"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-md": "1.5rem",
+                      "container-max": "1440px",
+                      "margin-mobile": "1rem",
+                      "stack-sm": "0.5rem",
+                      "stack-lg": "3rem",
+                      "gutter": "1.5rem",
+                      "margin-desktop": "4rem"
+              },
+              "fontFamily": {
+                      "headline-md": ["Hanken Grotesk"],
+                      "headline-lg": ["Hanken Grotesk"],
+                      "body-lg": ["Work Sans"],
+                      "body-sm": ["Work Sans"],
+                      "label-caps": ["Hanken Grotesk"],
+                      "display-xl": ["Hanken Grotesk"],
+                      "headline-lg-mobile": ["Hanken Grotesk"]
+              },
+              "fontSize": {
+                      "headline-md": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-lg": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            backdrop-filter: blur(8px);
+            background: rgba(255, 255, 255, 0.7);
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #000000 !important;
+            box-shadow: none !important;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-lg antialiased">
+<!-- TopAppBar -->
+<header class="bg-surface/80 backdrop-blur-md sticky top-0 z-50 border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-4 md:px-margin-desktop py-4 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-8">
+<h1 class="font-display-xl text-[24px] md:text-headline-md tracking-tighter text-primary uppercase leading-none">
+                    Minerais de Ferro
+                </h1>
+<nav class="hidden md:flex gap-6">
+<a href="index.html" class="text-on-background/70 hover:text-on-background transition-colors font-body-lg">Home</a>
+<a href="produto.html" class="text-on-background/70 hover:text-on-background transition-colors font-body-lg">Shop</a>
+<a href="sobre.html" class="text-on-background/70 hover:text-on-background transition-colors font-body-lg">About</a>
+<a href="contato.html" class="text-on-background/70 hover:text-on-background transition-colors font-body-lg">Contact</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:bg-surface-container-highest/10 p-2 rounded-full transition-all duration-300 scale-95 active:scale-90" data-icon="shopping_bag">shopping_bag</button>
+<button class="material-symbols-outlined text-primary hover:bg-surface-container-highest/10 p-2 rounded-full transition-all duration-300 scale-95 active:scale-90" data-icon="account_circle">account_circle</button>
+<button class="md:hidden material-symbols-outlined text-primary" data-icon="menu">menu</button>
+</div>
+</div>
+</header>
+<main class="w-full max-w-container-max mx-auto px-4 md:px-margin-desktop pt-12 md:pt-20 pb-stack-lg">
+<!-- Hero Section -->
+<section class="mb-20 text-center md:text-left">
+<p class="font-label-caps text-label-caps text-secondary mb-4">ENTRE EM CONTATO</p>
+<h2 class="font-headline-lg md:text-display-xl md:leading-[1.1] text-headline-lg-mobile mb-6 max-w-3xl">
+                Curadoria especializada para sua coleção particular.
+            </h2>
+</section>
+<!-- Main Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Information Column -->
+<div class="lg:col-span-5 flex flex-col gap-12">
+<!-- Contact Methods -->
+<div class="space-y-10">
+<div class="group">
+<p class="font-label-caps text-label-caps text-secondary mb-3">WHATSAPP</p>
+<a class="font-headline-md text-headline-md hover:text-secondary transition-colors inline-flex items-center gap-2" href="#">
+                            +55 (31) 98888-7777
+                            <span class="material-symbols-outlined text-sm opacity-0 group-hover:opacity-100 -translate-x-2 group-hover:translate-x-0 transition-all">arrow_outward</span>
+</a>
+</div>
+<div class="group">
+<p class="font-label-caps text-label-caps text-secondary mb-3">EMAIL</p>
+<a class="font-headline-md text-headline-md hover:text-secondary transition-colors inline-flex items-center gap-2" href="mailto:contato@mineraisdeferro.com.br">
+                            contato@mineraisdeferro.com.br
+                            <span class="material-symbols-outlined text-sm opacity-0 group-hover:opacity-100 -translate-x-2 group-hover:translate-x-0 transition-all">arrow_outward</span>
+</a>
+</div>
+<div class="group">
+<p class="font-label-caps text-label-caps text-secondary mb-3">GALERIA FÍSICA</p>
+<p class="font-headline-md text-headline-md leading-relaxed">
+                            Av. das Pedras, 1200<br/>
+                            Belo Horizonte, MG<br/>
+                            Brasil
+                        </p>
+</div>
+</div>
+<!-- Featured Image / Visual Anchor -->
+<div class="relative w-full aspect-square md:aspect-video lg:aspect-square bg-surface-container overflow-hidden rounded-lg">
+<img alt="Geological Specimen" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A high-end, macro photography of a rare and crystalline hematite iron mineral specimen with metallic luster and sharp geometric edges. The mineral is displayed on a minimalist white stone pedestal in a bright, professionally lit gallery setting with clean, soft shadows. The overall aesthetic is luxurious, modern, and clinical, reflecting the sophisticated brand identity of Minerais de Ferro." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkaFcq2jbVTPcQYbpJW2lMdr9aHL1Eho9eOaAiPCOO_EYxVybUNS44asajNxvW91-K9eEZlsTb7wPB97DYexDAboUK2DdxIkGAy1GZ2abZJoPifbwAJK3QOou-xJap3Az6CfQcC7sJGWYghxaGE-jXb8-_gdFPkzUX2x5lwRQWMjpBHpI25cTS-5g3DMRrB8j21V2kbxRScqcNygi-i7baVJ1NODJBlyO6ZXdgOgd_jQO1jzWiShCCx0JT4x0w7uo_phjDz8ZSsGA"/>
+</div>
+</div>
+<!-- Form Column -->
+<div class="lg:col-span-7 bg-white p-8 md:p-12 rounded-lg border border-outline-variant/30">
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="relative">
+<label class="font-label-caps text-label-caps text-secondary mb-2 block">NOME COMPLETO</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 font-body-lg placeholder:text-outline/50 transition-colors focus:border-primary" placeholder="Como podemos lhe chamar?" type="text"/>
+</div>
+<div class="relative">
+<label class="font-label-caps text-label-caps text-secondary mb-2 block">EMAIL</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 font-body-lg placeholder:text-outline/50 transition-colors focus:border-primary" placeholder="seu@email.com" type="email"/>
+</div>
+</div>
+<div class="relative">
+<label class="font-label-caps text-label-caps text-secondary mb-2 block">ASSUNTO</label>
+<select class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 font-body-lg text-on-surface/70 focus:text-on-surface transition-colors focus:ring-0 focus:border-primary cursor-pointer">
+<option>Aquisição de Peças</option>
+<option>Avaliação Geológica</option>
+<option>Suporte ao Cliente</option>
+<option>Outros Assuntos</option>
+</select>
+</div>
+<div class="relative">
+<label class="font-label-caps text-label-caps text-secondary mb-2 block">MENSAGEM</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 font-body-lg placeholder:text-outline/50 transition-colors focus:border-primary resize-none" placeholder="Escreva aqui sua solicitação ou dúvida..." rows="4"></textarea>
+</div>
+<div class="pt-4 flex flex-col md:flex-row gap-4 items-center">
+<button class="w-full md:w-auto px-10 py-4 bg-primary text-on-primary font-label-caps text-label-caps hover:bg-primary-container transition-all active:scale-95" type="submit">
+                            ENVIAR MENSAGEM
+                        </button>
+<div class="hidden md:block h-px w-12 bg-outline-variant"></div>
+<a class="w-full md:w-auto px-6 py-4 bg-[#25D366] text-white flex items-center justify-center gap-3 font-label-caps text-label-caps hover:opacity-90 transition-all active:scale-95 group" href="https://wa.me/5531988887777">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">chat</span>
+                            FALAR COM CONSULTOR AGORA
+                        </a>
+</div>
+</form>
+<div class="mt-16 pt-12 border-t border-outline-variant/30">
+<p class="font-label-caps text-label-caps text-secondary mb-6">NOSSAS REDES</p>
+<div class="flex gap-8">
+<a class="font-body-sm text-body-sm hover:text-primary transition-colors border-b border-transparent hover:border-primary" href="#">Instagram</a>
+<a class="font-body-sm text-body-sm hover:text-primary transition-colors border-b border-transparent hover:border-primary" href="#">LinkedIn</a>
+<a class="font-body-sm text-body-sm hover:text-primary transition-colors border-b border-transparent hover:border-primary" href="#">Facebook</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Visual Map / Geographic Anchor -->
+<section class="mt-32 w-full rounded-lg overflow-hidden border border-outline-variant/20 relative grayscale h-[400px]">
+<img alt="Map Context" class="w-full h-full object-cover" data-alt="A moody, atmospheric aerial photograph of the Iron Quadrangle region in Minas Gerais, Brazil, showcasing the dramatic geological formations and mountains. The image is presented in a sophisticated black and white aesthetic with high contrast, highlighting the ridges and valleys of the terrain. The lighting is low-angled, suggesting either dawn or dusk, creating deep shadows and luminous highlights that emphasize the ancient geological history of the area." data-location="Belo Horizonte, Brazil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWVsEIZvACwMxTNgkpL-AZPi8h_UhyTHsAG5HhcD7GysmYLFS6ER-w8J3Al4wxQqivXyw7aWRovPC70nyMKgq-TCYnz1afME1MWYpWFO-jLEA1RYy1l3xxxs9yfRQ33v-G0cPjUsGWe5ItlLr-y3iWpfL-D9JN8FNNeOThYVzP8VuuN-CtLwVx5A0UquF7-efAKOhLReMe52MpJiGT40VO2xxFsMTq8z7sFxVHxqjtnL-wt3MKU48vZw75OBQECSeVmkk9Dbv1DBM"/>
+<div class="absolute inset-0 bg-primary/5"></div>
+<div class="absolute bottom-8 left-8 bg-white p-6 shadow-2xl max-w-xs border border-outline-variant/20">
+<p class="font-label-caps text-label-caps text-primary mb-2">LOCALIZAÇÃO ESTRATÉGICA</p>
+<p class="font-body-sm text-body-sm text-secondary">Situados no coração do Quadrilátero Ferrífero, garantindo acesso às peças mais raras do mundo.</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant w-full">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-4 md:px-margin-desktop py-stack-lg max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<p class="font-label-caps text-label-caps text-primary mb-6">Minerais de Ferro</p>
+<p class="font-body-sm text-body-sm text-secondary leading-relaxed">
+                    A excelência geológica traduzida em peças de arte natural para colecionadores exigentes ao redor do globo.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<p class="font-label-caps text-label-caps text-on-surface mb-2">NAVEGAÇÃO</p>
+<a class="font-body-sm text-body-sm text-secondary hover:text-primary transition-colors" href="#">Catálogo</a>
+<a class="font-body-sm text-body-sm text-secondary hover:text-primary transition-colors" href="#">Leilões</a>
+<a class="font-body-sm text-body-sm text-secondary hover:text-primary transition-colors" href="#">Nossa História</a>
+</div>
+<div class="flex flex-col gap-4">
+<p class="font-label-caps text-label-caps text-on-surface mb-2">SUPORTE</p>
+<a class="font-body-sm text-body-sm text-secondary hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-secondary hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-secondary hover:text-primary transition-colors" href="#">Shipping Info</a>
+<a class="font-body-sm text-body-sm text-secondary hover:text-primary transition-colors" href="#">WhatsApp Support</a>
+</div>
+<div class="flex flex-col gap-4">
+<p class="font-label-caps text-label-caps text-on-surface mb-2">NEWSLETTER</p>
+<div class="flex border-b border-outline-variant pb-2">
+<input class="bg-transparent border-none p-0 text-body-sm w-full focus:ring-0" placeholder="Seu email" type="email"/>
+<button class="material-symbols-outlined text-primary">arrow_forward</button>
+</div>
+<p class="font-body-sm text-[10px] text-secondary/60">Inscreva-se para receber avisos de novas raridades.</p>
+</div>
+</div>
+<div class="px-4 md:px-margin-desktop py-8 border-t border-outline-variant/10 max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-sm text-body-sm text-secondary">© 2024 Minerais de Ferro Gallery. All rights reserved.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-secondary hover:text-primary cursor-pointer transition-colors" data-icon="payments">payments</span>
+<span class="material-symbols-outlined text-secondary hover:text-primary cursor-pointer transition-colors" data-icon="verified">verified</span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple form interaction logic
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button[type="submit"]');
+            const originalText = btn.innerText;
+            btn.innerText = 'ENVIANDO...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.innerText = 'MENSAGEM ENVIADA';
+                btn.classList.replace('bg-primary', 'bg-green-600');
+                e.target.reset();
+                
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.classList.replace('bg-green-600', 'bg-primary');
+                    btn.disabled = false;
+                }, 3000);
+            }, 1500);
+        });
+
+        // Sticky header behavior
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            const header = document.querySelector('header');
+            
+            if (currentScroll <= 0) {
+                header.classList.remove('shadow-sm');
+                return;
+            }
+            
+            if (currentScroll > lastScroll) {
+                header.style.transform = 'translateY(-100%)';
+            } else {
+                header.style.transform = 'translateY(0)';
+                header.classList.add('shadow-sm');
+            }
+            lastScroll = currentScroll;
+        });
+    </script>
+</body></html>
